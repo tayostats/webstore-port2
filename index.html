@@ -1,17 +1,341 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b13">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b13">
 <title>WORK — Eyitayo Odediran</title>
 <style>
-:root{color-scheme:dark;--bg:#090b13;--ink:#f4f4f7;--muted:#9da2b5;--line:#292d3c;--lime:#c7ff4a;--pink:#ff4cba;--blue:#56c8ff;--orange:#ff9b54}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:14px/1.55 "Courier New",monospace;overflow-x:hidden}body:before{content:"";position:fixed;inset:-30%;z-index:-2;background:radial-gradient(ellipse at 20% 20%,#2449a744,transparent 38%),radial-gradient(ellipse at 80% 55%,#92246633,transparent 35%),radial-gradient(ellipse at 52% 90%,#376d1740,transparent 34%);filter:blur(40px);animation:aurora 16s ease-in-out infinite alternate}body:after{content:"";pointer-events:none;position:fixed;inset:0;z-index:5;opacity:.14;background:repeating-linear-gradient(0deg,transparent 0 3px,#fff 4px,transparent 5px);mix-blend-mode:overlay}.grid{position:fixed;inset:0;z-index:-1;opacity:.12;pointer-events:none;background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(transparent,#000 22%,#000 80%,transparent)}@keyframes aurora{to{transform:translate3d(5%,3%,0) rotate(8deg) scale(1.08);filter:blur(60px) hue-rotate(35deg)}}.wrap{width:min(100% - 48px,920px);margin:0 auto;padding:44px 0 36px}.topline{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:11px;letter-spacing:0;text-transform:none}.signal{display:flex;gap:9px;align-items:center}.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 14px var(--lime);animation:pulse 1.8s infinite}@keyframes pulse{50%{opacity:.4;transform:scale(.72)}}h1{font-size:32px;line-height:1.2;letter-spacing:0;margin:40px 0 18px;font-weight:400}.intro{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:11px;margin-bottom:22px}.intro:before{content:"";height:1px;width:36px;background:var(--lime)}.list{position:relative;border-top:1px solid var(--line)}.cursor{position:absolute;left:-20px;top:0;width:4px;height:60px;background:var(--lime);box-shadow:0 0 8px #c7ff4a55;transform:translateY(0);transition:transform .58s cubic-bezier(.2,1.4,.3,1);z-index:2}.project{position:relative;border-bottom:1px solid var(--line);min-height:60px;opacity:0;transform:translateY(35px) scale(.97);transform-origin:center;transition:opacity .3s,background .35s}.project.ready{opacity:1;transform:none}.project.deal{animation:deal .82s cubic-bezier(.2,1.25,.3,1) both}.project.deal:nth-of-type(2){animation-delay:.12s}.project.deal:nth-of-type(3){animation-delay:.24s}@keyframes deal{0%{opacity:0;transform:translateY(-65px) scale(.9) rotateX(18deg)}62%{opacity:1;transform:translateY(9px) scale(1.025)}82%{transform:translateY(-4px) scale(.995)}100%{opacity:1;transform:translateY(0) scale(1)}}.project:hover,.project.selected{background:linear-gradient(90deg,#c7ff4a0c,transparent 75%)}.row{min-height:60px;display:flex;align-items:center;gap:18px;padding:0 12px}.index{font-size:11px;color:#73798c;letter-spacing:.1em}.project-link{flex:1;color:var(--ink);text-decoration:none;font-size:20px;font-weight:400;letter-spacing:0;transition:color .25s,transform .35s}.project:hover .project-link{color:var(--lime);transform:translateX(8px);animation:jitter .36s steps(2)}@keyframes jitter{25%{text-shadow:2px 0 var(--pink),-2px 0 var(--blue)}50%{text-shadow:-2px 0 var(--pink),2px 0 var(--blue)}75%{text-shadow:1px 0 var(--blue)}}.visit{font-size:10px;color:var(--muted);letter-spacing:0;opacity:0;transform:translateX(-8px);transition:.3s}.project:hover .visit{opacity:1;transform:none}.info{border:1px solid #3c4050;background:#151824;color:var(--muted);padding:5px 8px;border-radius:2px;font:400 10px "Courier New",monospace;letter-spacing:0;cursor:pointer;transition:.25s}.info:hover,.info[aria-expanded="true"]{color:var(--bg);background:var(--lime);border-color:var(--lime);box-shadow:0 0 18px #c7ff4a55}.detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .38s cubic-bezier(.2,.8,.2,1)}.detail.open{grid-template-rows:1fr}.detail-inner{overflow:hidden}.detail p{margin:0;padding:0 72px 0 58px;max-width:720px;color:#b8bdcc;font-size:13px;line-height:1.65;opacity:0;transform:translateY(-7px);transition:opacity .24s .05s,transform .32s}.detail.open p{padding-bottom:24px;opacity:1;transform:none}.about{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:32px 0 28px;color:#d8dbe5}.about-label{color:var(--lime);font-size:10px;letter-spacing:0;margin-right:8px}.about a{color:var(--blue);text-decoration:none;border-bottom:1px solid #56c8ff66}.about a:hover{color:var(--lime);border-color:var(--lime)}footer{border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;align-items:center;color:#747b8d;font-size:10px;letter-spacing:0}.start{color:var(--lime);animation:blink 1.1s steps(2,end) infinite}@keyframes blink{50%{opacity:.25}}.toast{position:fixed;right:24px;bottom:24px;z-index:10;background:#171b27;border:1px solid #4b536c;padding:14px 18px;color:var(--ink);font-size:13px;box-shadow:0 12px 42px #0009;transform:translateY(130%);transition:transform .45s cubic-bezier(.2,1.2,.3,1)}.toast.show{transform:translateY(0)}.toast strong{color:var(--lime)}:focus-visible{outline:2px solid var(--lime);outline-offset:4px}@media(max-width:600px){.wrap{width:calc(100% - 36px);padding-top:26px}.topline{font-size:10px}h1{margin-top:62px}.cursor{left:-12px}.row{gap:11px;padding:0 8px}.index{font-size:9px}.project-link{font-size:22px}.visit{display:none}.info{padding:8px 9px}.detail p{padding-left:39px;padding-right:12px;font-size:13px}.about{margin:34px 0}footer{font-size:9px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition-duration:.01ms!important}.project{opacity:1;transform:none}.detail{transition:none}}
+:root{color-scheme:dark;--bg:#090b13;--ink:#f4f4f7;--muted:#9da2b5;--line:#292d3c;--lime:#c7ff4a;--pink:#ff4cba;--blue:#56c8ff;--orange:#ff9b54}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:14px/1.55 "Courier New",monospace;overflow-x:hidden}
+
+/* ── aurora ─────────────────────────────────────────────
+   Static blur (rasterized once) + transform-only animation.
+   The old version animated `filter`, forcing a full-screen
+   gaussian blur + hue-rotate every frame. ─────────────── */
+body:before{
+  content:"";
+  position:fixed;
+  inset:-25%;
+  z-index:-2;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse at 20% 20%, #2449a766, transparent 40%),
+    radial-gradient(ellipse at 80% 55%, #92246655, transparent 38%),
+    radial-gradient(ellipse at 52% 90%, #376d1766, transparent 36%);
+  filter:blur(50px);
+  transform:translateZ(0);
+  will-change:transform;
+  animation:aurora 22s ease-in-out infinite alternate;
+}
+@keyframes aurora{
+  from{transform:translate3d(-2%,-1%,0) rotate(-2deg) scale(1)}
+  to  {transform:translate3d( 3%, 2%,0) rotate( 4deg) scale(1.05)}
+}
+
+/* ── scanlines ──────────────────────────────────────────
+   Removed mix-blend-mode:overlay — it forced a full-viewport
+   backdrop re-composite on every animation frame. ─────── */
+body:after{
+  content:"";
+  pointer-events:none;
+  position:fixed;
+  inset:0;
+  z-index:5;
+  opacity:.07;
+  background:repeating-linear-gradient(0deg,transparent 0 3px,#fff 4px,transparent 5px);
+}
+
+/* ── grid ───────────────────────────────────────────────
+   Dropped mask-image (known repaint trap on fixed full-screen
+   layers in Chrome). ──────────────────────────────────── */
+.grid{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  opacity:.12;
+  pointer-events:none;
+  background-image:
+    linear-gradient(#fff1 1px,transparent 1px),
+    linear-gradient(90deg,#fff1 1px,transparent 1px);
+  background-size:52px 52px;
+}
+
+.wrap{width:min(100% - 48px,920px);margin:0 auto;padding:44px 0 36px}
+.topline{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:11px;letter-spacing:0;text-transform:none}
+.signal{display:flex;gap:9px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 14px var(--lime);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.4;transform:scale(.72)}}
+h1{font-size:32px;line-height:1.2;letter-spacing:0;margin:40px 0 18px;font-weight:400}
+.intro{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:11px;margin-bottom:22px}
+.intro:before{content:"";height:1px;width:36px;background:var(--lime)}
+.list{position:relative;border-top:1px solid var(--line)}
+.cursor{
+  position:absolute;left:-20px;top:0;width:4px;height:60px;
+  background:var(--lime);box-shadow:0 0 8px #c7ff4a55;
+  transform:translateY(0);
+  transition:transform .58s cubic-bezier(.2,1.4,.3,1);
+  z-index:2;
+  will-change:transform;
+}
+.project{
+  position:relative;
+  border-bottom:1px solid var(--line);
+  min-height:60px;
+  opacity:0;
+  transform:translateY(35px) scale(.97);
+  transform-origin:center;
+  transition:opacity .3s,background .35s;
+  contain:paint;              /* isolate the deal animation from siblings */
+}
+.project.ready{opacity:1;transform:none}
+.project.deal{animation:deal .82s cubic-bezier(.2,1.25,.3,1) both}
+.project.deal:nth-of-type(2){animation-delay:.12s}
+.project.deal:nth-of-type(3){animation-delay:.24s}
+@keyframes deal{
+  0%{opacity:0;transform:translateY(-65px) scale(.9) rotateX(18deg)}
+  62%{opacity:1;transform:translateY(9px) scale(1.025)}
+  82%{transform:translateY(-4px) scale(.995)}
+  100%{opacity:1;transform:translateY(0) scale(1)}
+}
+.project:hover,.project.selected{background:linear-gradient(90deg,#c7ff4a0c,transparent 75%)}
+.row{min-height:60px;display:flex;align-items:center;gap:18px;padding:0 12px}
+.index{font-size:11px;color:#73798c;letter-spacing:.1em}
+.project-link{
+  flex:1;color:var(--ink);text-decoration:none;
+  font-size:20px;font-weight:400;letter-spacing:0;
+  transition:color .25s,transform .35s;
+}
+.project:hover .project-link{color:var(--lime);transform:translateX(8px)}
+/* glitch only on real pointer devices — skip on touch */
+@media(hover:hover){
+  .project:hover .project-link{animation:jitter .36s steps(2)}
+}
+@keyframes jitter{
+  25%{text-shadow:2px 0 var(--pink),-2px 0 var(--blue)}
+  50%{text-shadow:-2px 0 var(--pink),2px 0 var(--blue)}
+  75%{text-shadow:1px 0 var(--blue)}
+}
+.visit{font-size:10px;color:var(--muted);letter-spacing:0;opacity:0;transform:translateX(-8px);transition:.3s}
+.project:hover .visit{opacity:1;transform:none}
+.info{
+  border:1px solid #3c4050;background:#151824;color:var(--muted);
+  padding:5px 8px;border-radius:2px;
+  font:400 10px "Courier New",monospace;letter-spacing:0;
+  cursor:pointer;transition:.25s;
+}
+.info:hover,.info[aria-expanded="true"]{
+  color:var(--bg);background:var(--lime);border-color:var(--lime);
+  box-shadow:0 0 18px #c7ff4a55;
+}
+.detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .38s cubic-bezier(.2,.8,.2,1)}
+.detail.open{grid-template-rows:1fr}
+.detail-inner{overflow:hidden}
+.detail p{
+  margin:0;padding:0 72px 0 58px;max-width:720px;
+  color:#b8bdcc;font-size:13px;line-height:1.65;
+  opacity:0;transform:translateY(-7px);
+  transition:opacity .24s .05s,transform .32s;
+}
+.detail.open p{padding-bottom:24px;opacity:1;transform:none}
+.about{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:32px 0 28px;color:#d8dbe5}
+.about-label{color:var(--lime);font-size:10px;letter-spacing:0;margin-right:8px}
+.about a{color:var(--blue);text-decoration:none;border-bottom:1px solid #56c8ff66}
+.about a:hover{color:var(--lime);border-color:var(--lime)}
+footer{
+  border-top:1px solid var(--line);padding-top:12px;
+  display:flex;justify-content:space-between;align-items:center;
+  color:#747b8d;font-size:10px;letter-spacing:0;
+}
+.start{color:var(--lime);animation:blink 1.1s steps(2,end) infinite}
+@keyframes blink{50%{opacity:.25}}
+.toast{
+  position:fixed;right:24px;bottom:24px;z-index:10;
+  background:#171b27;border:1px solid #4b536c;
+  padding:14px 18px;color:var(--ink);font-size:13px;
+  box-shadow:0 12px 42px #0009;
+  transform:translateY(130%);
+  transition:transform .45s cubic-bezier(.2,1.2,.3,1);
+}
+.toast.show{transform:translateY(0)}
+.toast strong{color:var(--lime)}
+:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 36px);padding-top:26px}
+  .topline{font-size:10px}
+  h1{margin-top:62px}
+  .cursor{left:-12px}
+  .row{gap:11px;padding:0 8px}
+  .index{font-size:9px}
+  .project-link{font-size:22px}
+  .visit{display:none}
+  .info{padding:8px 9px}
+  .detail p{padding-left:39px;padding-right:12px;font-size:13px}
+  .about{margin:34px 0}
+  footer{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition-duration:.01ms!important}
+  .project{opacity:1;transform:none}
+  .detail{transition:none}
+}
 </style>
 </head>
-<body><div class="grid" aria-hidden="true"></div><main class="wrap"><div class="topline"><span>EYITAYO ODEDIRAN</span><span class="signal"><i class="dot"></i> </span></div><h1>WORK</h1><div class="intro">SELECT A PROJECT TO EXPLORE</div><section class="list" aria-label="Selected projects"><div class="cursor" aria-hidden="true"></div>
-<article class="project selected" data-index="0"><div class="row"><span class="index">01</span><a class="project-link" href="https://bolapsd.xyz" target="_blank" rel="noopener noreferrer">BOLAPSD</a><span class="visit">VISIT ↗</span><button class="info" aria-expanded="false" aria-controls="detail-1">INFO</button></div><div class="detail" id="detail-1"><div class="detail-inner"><p>E-commerce site for a Lagos-based streetwear brand. Built for drop culture — bold product presentation, fast browsing, and a checkout flow that suits a young, mobile-first audience.</p></div></div></article>
-<article class="project" data-index="1"><div class="row"><span class="index">02</span><a class="project-link" href="https://byfalase.com" target="_blank" rel="noopener noreferrer">BYFALASE</a><span class="visit">VISIT ↗</span><button class="info" aria-expanded="false" aria-controls="detail-2">INFO</button></div><div class="detail" id="detail-2"><div class="detail-inner"><p>E-commerce site for an upcoming fashion house. Clean, editorial storefront built to make a new label look established — lookbook-style layout, product pages, and a full shopping flow.</p></div></div></article>
-<article class="project" data-index="2"><div class="row"><span class="index">03</span><a class="project-link" href="https://rodelia-site.vercel.app" target="_blank" rel="noopener noreferrer">RODELIA</a><span class="visit">VISIT ↗</span><button class="info" aria-expanded="false" aria-controls="detail-3">INFO</button></div><div class="detail" id="detail-3"><div class="detail-inner"><p>Web presence for a restaurant and lounge. Menu, atmosphere, and location front and center — designed to make people want to walk in, not just scroll.</p></div></div></article>
-</section><section class="about"><span class="about-label">ABOUT</span><span>I build websites for fun.</span><span>—</span><a href="https://www.linkedin.com/in/eyitayo-odediran/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></section><footer><span>© EYITAYO ODEDIRAN</span><span class="start">▶ PRESS START</span></footer></main><div class="toast" role="status" aria-live="polite">Achievement unlocked: <strong>PROJECT OPENED</strong></div>
+<body>
+<div class="grid" aria-hidden="true"></div>
+<main class="wrap">
+  <div class="topline">
+    <span>EYITAYO ODEDIRAN</span>
+    <span class="signal"><i class="dot"></i> </span>
+  </div>
+  <h1>WORK</h1>
+  <div class="intro">SELECT A PROJECT TO EXPLORE</div>
+
+  <section class="list" aria-label="Selected projects">
+    <div class="cursor" aria-hidden="true"></div>
+
+    <article class="project selected" data-index="0">
+      <div class="row">
+        <span class="index">01</span>
+        <a class="project-link" href="https://bolapsd.xyz" target="_blank" rel="noopener noreferrer">BOLAPSD</a>
+        <span class="visit">VISIT ↗</span>
+        <button class="info" aria-expanded="false" aria-controls="detail-1">INFO</button>
+      </div>
+      <div class="detail" id="detail-1">
+        <div class="detail-inner"><p>E-commerce site for a Lagos-based streetwear brand. Built for drop culture — bold product presentation, fast browsing, and a checkout flow that suits a young, mobile-first audience.</p></div>
+      </div>
+    </article>
+
+    <article class="project" data-index="1">
+      <div class="row">
+        <span class="index">02</span>
+        <a class="project-link" href="https://byfalase.com" target="_blank" rel="noopener noreferrer">BYFALASE</a>
+        <span class="visit">VISIT ↗</span>
+        <button class="info" aria-expanded="false" aria-controls="detail-2">INFO</button>
+      </div>
+      <div class="detail" id="detail-2">
+        <div class="detail-inner"><p>E-commerce site for an upcoming fashion house. Clean, editorial storefront built to make a new label look established — lookbook-style layout, product pages, and a full shopping flow.</p></div>
+      </div>
+    </article>
+
+    <article class="project" data-index="2">
+      <div class="row">
+        <span class="index">03</span>
+        <a class="project-link" href="https://rodelia-site.vercel.app" target="_blank" rel="noopener noreferrer">RODELIA</a>
+        <span class="visit">VISIT ↗</span>
+        <button class="info" aria-expanded="false" aria-controls="detail-3">INFO</button>
+      </div>
+      <div class="detail" id="detail-3">
+        <div class="detail-inner"><p>Web presence for a restaurant and lounge. Menu, atmosphere, and location front and center — designed to make people want to walk in, not just scroll.</p></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="about">
+    <span class="about-label">ABOUT</span>
+    <span>I build websites for fun.</span>
+    <span>—</span>
+    <a href="https://www.linkedin.com/in/eyitayo-odediran/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+  </section>
+
+  <footer>
+    <span>© EYITAYO ODEDIRAN</span>
+    <span class="start">▶ PRESS START</span>
+  </footer>
+</main>
+
+<div class="toast" role="status" aria-live="polite">Achievement unlocked: <strong>PROJECT OPENED</strong></div>
+
 <script>
-(()=>{const items=[...document.querySelectorAll('.project')],cursor=document.querySelector('.cursor'),toast=document.querySelector('.toast');let selected=0,timer;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;function select(i){selected=(i+items.length)%items.length;items.forEach((x,n)=>x.classList.toggle('selected',n===selected));const target=items[selected];cursor.style.transform=`translateY(${target.offsetTop}px)`}function closeAll(){items.forEach(x=>{x.querySelector('.info').setAttribute('aria-expanded','false');x.querySelector('.detail').classList.remove('open')})}items.forEach((item,i)=>{const button=item.querySelector('.info');item.addEventListener('pointerenter',()=>select(i));item.addEventListener('focusin',()=>select(i));button.addEventListener('click',()=>{select(i);const opening=button.getAttribute('aria-expanded')!=='true';closeAll();if(opening){button.setAttribute('aria-expanded','true');item.querySelector('.detail').classList.add('open')}});item.querySelector('.project-link').addEventListener('click',()=>{toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),2300)})});document.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();select(selected+(e.key==='ArrowDown'?1:-1))}else if(e.key==='Enter'&&!['A','BUTTON'].includes(document.activeElement.tagName)){e.preventDefault();items[selected].querySelector('.project-link').click()}else if(e.key==='Escape')closeAll()});window.addEventListener('resize',()=>select(selected));if(reduced){items.forEach(x=>x.classList.add('ready'))}else{items.forEach((x,i)=>{x.classList.add('deal');x.addEventListener('animationend',()=>x.classList.add('ready'),{once:true})})}requestAnimationFrame(()=>select(0))})();
-</script></body></html>
+(() => {
+  const items  = [...document.querySelectorAll('.project')];
+  const cursor = document.querySelector('.cursor');
+  const toast  = document.querySelector('.toast');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let selected = 0;
+  let toastTimer;
+  let cursorFrame;
+
+  /* Move the cursor to the selected row. Batched into a single
+     rAF so rapid hover events never thrash layout, and skipped
+     entirely when the target hasn't changed. */
+  function moveCursor() {
+    cancelAnimationFrame(cursorFrame);
+    cursorFrame = requestAnimationFrame(() => {
+      cursor.style.transform = `translateY(${items[selected].offsetTop}px)`;
+    });
+  }
+
+  function select(i) {
+    i = (i + items.length) % items.length;
+    if (i !== selected) {
+      selected = i;
+      items.forEach((el, n) => el.classList.toggle('selected', n === selected));
+    }
+    moveCursor();
+  }
+
+  function closeAll() {
+    items.forEach(el => {
+      el.querySelector('.info').setAttribute('aria-expanded', 'false');
+      el.querySelector('.detail').classList.remove('open');
+    });
+  }
+
+  items.forEach((item, i) => {
+    const button = item.querySelector('.info');
+
+    item.addEventListener('pointerenter', () => select(i));
+    item.addEventListener('focusin',       () => select(i));
+
+    button.addEventListener('click', () => {
+      select(i);
+      const opening = button.getAttribute('aria-expanded') !== 'true';
+      closeAll();
+      if (opening) {
+        button.setAttribute('aria-expanded', 'true');
+        item.querySelector('.detail').classList.add('open');
+      }
+      moveCursor();
+    });
+
+    item.querySelector('.project-link').addEventListener('click', () => {
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2300);
+    });
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      select(selected + (e.key === 'ArrowDown' ? 1 : -1));
+    } else if (e.key === 'Enter' && !['A','BUTTON'].includes(document.activeElement.tagName)) {
+      e.preventDefault();
+      items[selected].querySelector('.project-link').click();
+    } else if (e.key === 'Escape') {
+      closeAll();
+      moveCursor();
+    }
+  });
+
+  window.addEventListener('resize', () => select(selected));
+
+  /* Deal-in animation */
+  if (reduced) {
+    items.forEach(x => x.classList.add('ready'));
+  } else {
+    items.forEach(x => {
+      x.classList.add('deal');
+      x.addEventListener('animationend', () => x.classList.add('ready'), { once: true });
+    });
+  }
+
+  requestAnimationFrame(() => select(0));
+})();
+</script>
+</body>
+</html>
